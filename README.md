@@ -1,13 +1,15 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=B536FF&width=540&lines=Hello+World!+I'm+Huda+Gaber+%F0%9F%91%8B%E2%9C%A8;Blockchain+%7C+Go+%7C+Spring+Boot+%7C+SQL+%7C+Embedded)](https://git.io/typing-svg) <br>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=B536FF&width=560&lines=Hello+World!+I'm+Huda+Gaber+%F0%9F%91%8B%E2%9C%A8;Blockchain+%7C+Go+%7C+Spring+Boot+%7C+SQL+%7C+Embedded)](https://git.io/typing-svg) <br>
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Workspace" width="40%"/>
 <br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=HudaGaber&style=flat&color=b57cff&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-gaber-70a28128a/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/HudaGaber)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gaberhuda95@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=gaberhuda95@gmail.com)
+<br>
+<sub>📧 gaberhuda95@gmail.com</sub>
 </div>
 
 <hr></hr>
