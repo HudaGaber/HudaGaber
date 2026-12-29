@@ -7,7 +7,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=HudaGaber&style=flat&color=b57cff&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-gaber-70a28128a/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/HudaGaber)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](gaberhuda95@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gaberhuda95@gmail.com)
 </div>
 
 <hr></hr>
