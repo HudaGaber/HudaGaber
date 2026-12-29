@@ -1,7 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=synthwave&color=0:1a0b2e,50:6d28d9,100:b536ff&height=170&section=header&text=Huda%20Gaber%20Saad&fontSize=40&fontColor=ffffff&animation=fadeIn&desc=Communications%20%26%20Electronics%20Engineer%20%7C%20Alexandria%20University&descAlignY=72&descSize=16" width="100%"/>
 
-<br>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&pause=1100&color=C084FC&center=true&vCenter=true&width=680&lines=Backend+Engineer+%7C+Go+%26+Java+Spring+Boot;Blockchain+%26+Smart+Contracts+%7C+SQL+%26+PostgreSQL;Embedded+Systems+%26+FOTA+%7C+Technical+Research)](https://git.io/typing-svg)
 
