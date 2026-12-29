@@ -13,7 +13,6 @@
 </div>
 
 <hr></hr>
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/HudaGaber/HudaGaber/main/assets/tech-banner.jpg" alt="Blockchain, Go, Spring Boot, SQL and Embedded Tech Stack" width="100%"/>
+  <img src="https://private-user-images.githubusercontent.com/74038190/240304586-d48893bd-0757-481c-8d7e-ba3e163feae7.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg1NzQ3MDcsIm5iZiI6MTc5ODU3NDQwNywicGF0aCI6Ii83NDAzODE5MC8yNDAzMDQ1ODYtZDQ4ODkzYmQtMDc1Ny00ODFjLThkN2UtYmEzZTE2M2ZlYWU3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMjklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjI5VDIwMDAwN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRhZTMxZTEzNGMzMmRhYTA1YjRjMTFkY2Q1ZWY4YzNlN2ZjMTFhMDY4ZWRmOTZkNWUyNzU5YjhlZDAxYzU1NzYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.gXSmjjlmDPPd4PD_jpNTJf6g59-TkFyZVqFgkTvvgww" alt="Blockchain, Go, Spring Boot, SQL and Embedded Tech Stack" width="100%"/>
 </div>
